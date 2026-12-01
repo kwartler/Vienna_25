@@ -25,7 +25,7 @@ chunkText <- function(textMarkdown, chunkSize = 4000, overlap = 0) {
 
 
 # Jina doesn't really need an API key at the moment but you need it for other services so showing how
-jinaAPI <- 'jina_f6685d8f557149b5888c92063a7572b2s4usyeWQRGTKaSWjcU8wN-H-uwj3'
+jinaAPI <- 'j...3'
 headers = c(
   Authorization = paste0("Bearer ", jinaAPI),
   `X-Remove-Selector` = "header, table, #id", #optional
